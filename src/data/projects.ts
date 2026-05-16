@@ -117,8 +117,8 @@ export const projects: Project[] = [
     location: "Near Shri Khatu Shyam Ji Temple, Rajasthan",
     description: "ARS Developers presents your dream home at the feet of Shri Khatu Shyam Ji. A 71 Acre Government Approved Project featuring The Hill View Resort (5 Star) - a premium township designed for luxury living and spiritual serenity.",
     plotSizes: ["100 sq. yards", "200 sq. yards", "500 sq. yards"],
-    startingPrice: "₹3,600/sq.yd",
-    pricePerUnit: "₹3,600 per sq. yard",
+    startingPrice: "₹4,500/sq.yd",
+    pricePerUnit: "₹4,500 per sq. yard",
     highlights: [
       "71 Acre Govt. Approved Project",
       "Features The Hill View Resort (5 Star)",
