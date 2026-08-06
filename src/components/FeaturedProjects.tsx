@@ -5,44 +5,16 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { projects as projectsData } from "@/data/projects";
-import projectMainImage from "@/assets/project-main.jpg";
-import project2MainImage from "@/assets/project2-main.jpg";
-import project3KeyPlanImage from "@/assets/project3-keyplan.png";
-import project4MainImage from "@/assets/project4-main.jpeg";
 
-const projects = [{
-  id: 1,
-  title: projectsData[0].name,
-  location: projectsData[0].location,
-  price: projectsData[0].startingPrice,
-  image: projectMainImage,
-  plotSizes: projectsData[0].plotSizes.join(', '),
-  status: "Available"
-}, {
-  id: 2,
-  title: projectsData[1].name,
-  location: projectsData[1].location,
-  price: projectsData[1].pricePerUnit || projectsData[1].startingPrice,
-  image: project2MainImage,
-  plotSizes: projectsData[1].plotSizes.join(', '),
-  status: "New Launch"
-}, {
-  id: 3,
-  title: projectsData[2].name,
-  location: projectsData[2].location,
-  price: projectsData[2].startingPrice,
-  image: project3KeyPlanImage,
-  plotSizes: "350 - 900 sq. yards",
-  status: "Farm House"
-}, {
-  id: 4,
-  title: projectsData[3].name,
-  location: projectsData[3].location,
-  price: projectsData[3].startingPrice,
-  image: project4MainImage,
-  plotSizes: "100 / 200 / 500 sq. yards",
-  status: "5 Star Resort"
-}];
+const projects = projectsData.map((p) => ({
+  id: p.id,
+  title: p.name,
+  location: p.location,
+  price: p.pricePerUnit || p.startingPrice,
+  image: p.mainImage,
+  plotSizes: p.plotSizes.join(', '),
+  status: p.highlights?.[0] || "Available"
+}));
 const ProjectCard = ({
   project,
   index
