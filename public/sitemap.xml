@@ -60,6 +60,18 @@
       <image:caption>Plotted development at Chidiyapur, Haridwar-Nainital Main Road, Uttarakhand</image:caption>
     </image:image>
   </url>
+  <!-- Project 6: Shri Shyama Eco-Valley Township - Ajeetgarh (NEWEST) -->
+  <url>
+    <loc>https://www.arsdevelopers.co.in/project/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.arsdevelopers.co.in/assets/eco-valley/eco-main.jpg</image:loc>
+      <image:title>Shri Shyama Eco-Valley Township - 95 Acre Premium Plots in Ajeetgarh</image:title>
+      <image:caption>Premium plotted community on Ajeetgarh-Neem ka Thana Road, Khatushyam, Rajasthan</image:caption>
+    </image:image>
+  </url>
 
 </urlset>
 

@@ -23,6 +23,13 @@ import kailashBookingImage from "@/assets/kailash-valley/kailash-booking.jpg";
 import kailashKeyPlanImage from "@/assets/kailash-valley/kailash-keyplan.jpg";
 import kailashPlotsImage from "@/assets/kailash-valley/kailash-plots.jpg";
 
+// Shri Shyama Eco-Valley Township
+import ecoMainImage from "@/assets/eco-valley/eco-main.jpg";
+import ecoAmenitiesImage from "@/assets/eco-valley/eco-amenities.jpg";
+import ecoKeyPlanImage from "@/assets/eco-valley/eco-keyplan.jpg";
+import ecoPlotsImage from "@/assets/eco-valley/eco-plots.jpg";
+import ecoBookingImage from "@/assets/eco-valley/eco-booking.jpg";
+
 export interface Project {
   id: number;
   name: string;
@@ -79,6 +86,54 @@ export const projects: Project[] = [
     bookingPlanImage: kailashBookingImage,
     mapUrl: "https://maps.app.goo.gl/Chidiyapur-Haridwar",
     mapEmbedUrl: "https://maps.google.com/maps?q=Chidiyapur,+Haridwar,+Uttarakhand&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  },
+  {
+    id: 6,
+    name: "Shri Shyama Eco-Valley Township",
+    location: "Ajeetgarh – Neem ka Thana Road, Ajeetgarh, Khatushyam, Rajasthan",
+    description: "ARS Developers presents Shri Shyama Eco-Valley Township — a magnificent 95 Acre premium plotted community at Ajeetgarh on the Neem ka Thana Road. Nature, Comfort, Luxury, Together. Featuring world-class amenities, residential plots, premium villas, and commercial shops in a green & gated community.",
+    plotSizes: ["100 sq. yards", "125 sq. yards", "150 sq. yards", "200 sq. yards", "Villa: 300 sq. yards", "Large Home Site: 500 sq. yards", "Market Shop: 200 sq. yards"],
+    startingPrice: "₹5,300/sq.yd",
+    pricePerUnit: "₹5,300 per sq. yard (Plots) | ₹6,300 per sq. yard (Villas & Shops)",
+    highlights: [
+      "95 Acre Premium Plotted Community",
+      "66 Ft Main Entry Road",
+      "Plots from ₹5,300/sq.yd | Villas & Shops at ₹6,300/sq.yd",
+      "Green & Clean Environment",
+      "Security & Gated Community with CCTV",
+      "Water & Electricity Facilities",
+      "High Appreciation Value",
+      "30 mins from Khatu Shyam Ji Temple"
+    ],
+    amenities: [
+      "Swimming Pool",
+      "Gymnasium",
+      "Club House",
+      "Landscaped Gardens",
+      "Cricket Court / Pitch",
+      "Tennis Court",
+      "Badminton Court",
+      "Basketball Court",
+      "Amphitheatre",
+      "Indoor Games / Table Tennis",
+      "Children's Play Area",
+      "Jogging Track",
+      "Skating Rink",
+      "Meditation / Yoga Area",
+      "Banquet Hall",
+      "Visitors Parking",
+      "Gated Community & CCTV",
+      "24-Hour Water Supply",
+      "Rainwater Harvesting",
+      "Cafeteria / Food Court"
+    ],
+    mainImage: ecoMainImage,
+    amenitiesImage: ecoAmenitiesImage,
+    keyPlanImage: ecoKeyPlanImage,
+    plotLayoutImage: ecoPlotsImage,
+    bookingPlanImage: ecoBookingImage,
+    mapUrl: "https://maps.app.goo.gl/b1J8FKGATM1bERC1A",
+    mapEmbedUrl: "https://maps.google.com/maps?q=27.481736,75.841688&t=&z=13&ie=UTF8&iwloc=&output=embed"
   },
   {
     id: 4,
