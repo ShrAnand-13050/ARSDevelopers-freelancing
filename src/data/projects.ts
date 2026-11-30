@@ -16,6 +16,13 @@ import project3LayoutImage from "@/assets/project3-layout.jpeg";
 import project4Phase2MainImage from "@/assets/project4-phase2-main.png";
 import project4LayoutImage from "@/assets/project4-layout.jpeg";
 
+// Kailash Valley Township
+import kailashMainImage from "@/assets/kailash-valley/kailash-main.jpg";
+import kailashAmenitiesImage from "@/assets/kailash-valley/kailash-amenities.jpg";
+import kailashBookingImage from "@/assets/kailash-valley/kailash-booking.jpg";
+import kailashKeyPlanImage from "@/assets/kailash-valley/kailash-keyplan.jpg";
+import kailashPlotsImage from "@/assets/kailash-valley/kailash-plots.jpg";
+
 export interface Project {
   id: number;
   name: string;
@@ -37,6 +44,42 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 5,
+    name: "Kailash Valley Township",
+    location: "Chidiyapur, Haridwar–Nainital Main Road, Haridwar, Uttarakhand",
+    description: "ARS Developers presents Kailash Valley — a premium plotted development at Chidiyapur on the Haridwar–Nainital Main Road. Live with Nature, Invest for a Better Tomorrow. A Spiritual Place, A Progressive Future — where the purity of the Ganga meets lush forests, wildlife and serene mountain landscapes.",
+    plotSizes: ["100 sq. yards", "200 sq. yards", "300 sq. yards", "Villa: 450 sq. yards", "Farmhouse: 500 sq. yards"],
+    startingPrice: "₹6,900/sq.yd",
+    pricePerUnit: "₹6,900 per sq. yard",
+    highlights: [
+      "Best Air Quality — 30 AQI",
+      "Ganga Jal Water Supply — Pure & Sacred Source",
+      "Lush Forest Area — Green & Pollution Free Environment",
+      "Jungle Safari — Experience Nature at Its Best",
+      "Near Har Ki Pauri (10–15 min) & Rajaji National Park (15–20 min)",
+      "A Name You Can Trust — ARS Developers"
+    ],
+    amenities: [
+      "Gated Community",
+      "Wide Internal Roads",
+      "Parks & Green Spaces",
+      "Temple Within Campus",
+      "24x7 Security",
+      "Club House",
+      "Children Play Area",
+      "Jogging Track",
+      "Lighting",
+      "Ganga Water Supply"
+    ],
+    mainImage: kailashMainImage,
+    amenitiesImage: kailashAmenitiesImage,
+    keyPlanImage: kailashKeyPlanImage,
+    plotLayoutImage: kailashPlotsImage,
+    bookingPlanImage: kailashBookingImage,
+    mapUrl: "https://maps.app.goo.gl/Chidiyapur-Haridwar",
+    mapEmbedUrl: "https://maps.google.com/maps?q=Chidiyapur,+Haridwar,+Uttarakhand&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  },
   {
     id: 4,
     name: "Shri Shyama Hill Valley Township",
