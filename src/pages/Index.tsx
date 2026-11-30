@@ -6,7 +6,7 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import FloatingActions from "@/components/FloatingActions";
 import SEO from "@/components/SEO";
-import AnnouncementPopup, { GrandLaunchSection } from "@/components/AnnouncementBanner";
+import { GrandLaunchSection } from "@/components/AnnouncementBanner";
 
 const Index = () => {
   return (
@@ -17,7 +17,6 @@ const Index = () => {
         keywords="ARS Developers, plots in Khatu Shyam, residential plots Sikar, Barsana plots, Shri Shyama Township, Shree Ji Kuteer, farm house Rajasthan, property near Khatu Shyam Temple, plots in Mathura, real estate Faridabad, buy plots Rajasthan, investment plots India"
         url="https://www.arsdevelopers.co.in/"
       />
-      <AnnouncementPopup />
       <Navbar />
       <Hero />
       <GrandLaunchSection />
